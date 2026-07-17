@@ -1,4 +1,4 @@
 """lilnig"""
 def main():
-    print("fk u")
+    print("fk u oh wow")
 main()
